@@ -97,7 +97,15 @@
     "TTRPG Sounds/music/Атмосфера/Мистическая.mp3": {},
     "TTRPG Sounds/music/Атмосфера/Мистическая2.mp3": {
       "loop": true
-    }
+    },
+    "TTRPG Sounds/music/Атмосфера/небольшой эпик-фон.mp3": {},
+    "TTRPG Sounds/music/Атмосфера/Победа-достяжение.mp3": {},
+    "TTRPG Sounds/music/Бой/Бой-ведьмак.mp3": {},
+    "TTRPG Sounds/music/Бой/Бой-побег.mp3": {},
+    "TTRPG Sounds/music/Бой/Бой-просто.mp3": {},
+    "TTRPG Sounds/music/Окружение/Пещера-темное.mp3": {},
+    "TTRPG Sounds/music/Таверны/Таверна -спокойная.mp3": {},
+    "TTRPG Sounds/music/Таверны/Таверна-драка.mp3": {}
   },
   "playlistPrefs": {
     "TTRPG Sounds/music/Поселения/Город": {}
