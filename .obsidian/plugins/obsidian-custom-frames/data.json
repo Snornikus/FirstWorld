@@ -1,0 +1,17 @@
+{
+  "frames": [
+    {
+      "url": "https://5e14.ttg.club/",
+      "displayName": "TTG",
+      "icon": "book-type",
+      "hideOnMobile": true,
+      "addRibbonIcon": true,
+      "openInCenter": true,
+      "zoomLevel": 1,
+      "forceIframe": false,
+      "customCss": "",
+      "customJs": ""
+    }
+  ],
+  "padding": 5
+}

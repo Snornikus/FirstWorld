@@ -1,0 +1,106 @@
+{
+  "settings": {
+    "rootFolder": "TTRPG Sounds/music",
+    "includeRootFiles": false,
+    "folders": [
+      "TTRPG Sounds"
+    ],
+    "extensions": [
+      "mp3",
+      "ogg",
+      "wav",
+      "m4a",
+      "flac",
+      "opus"
+    ],
+    "defaultFadeInMs": 3000,
+    "defaultFadeOutMs": 3000,
+    "allowOverlap": true,
+    "masterVolume": 1,
+    "mediaElementThresholdMB": 25,
+    "ambienceVolume": 1,
+    "simpleView": false,
+    "folderViewModes": {},
+    "tileHeightPx": 100,
+    "noteIconSizePx": 40,
+    "toolbarFourFolders": false,
+    "maxAudioCacheMB": 512,
+    "thumbnailFolderEnabled": false,
+    "thumbnailFolderPath": "",
+    "arrangementEnabled": false,
+    "arrangementFirst": "default",
+    "arrangementSecond": "default",
+    "arrangementThird": "default",
+    "style": {
+      "sounds": {
+        "cardBg": "",
+        "cardBorder": "",
+        "tileBorder": "",
+        "buttonBg": "",
+        "buttonBorder": "",
+        "buttonColor": ""
+      },
+      "ambience": {
+        "cardBg": "",
+        "cardBorder": "",
+        "tileBorder": "",
+        "buttonBg": "",
+        "buttonBorder": "",
+        "buttonColor": ""
+      },
+      "playlists": {
+        "cardBg": "",
+        "cardBorder": "",
+        "tileBorder": "",
+        "buttonBg": "",
+        "buttonBorder": "",
+        "buttonColor": ""
+      }
+    }
+  },
+  "soundPrefs": {
+    "TTRPG Sounds/music/Окружение/Пещера (1).mp3": {},
+    "TTRPG Sounds/music/Бой/Бой(просто).mp3": {
+      "loop": true
+    },
+    "TTRPG Sounds/music/Таверны/Таверна (спокойная).mp3": {},
+    "TTRPG Sounds/music/Атмосфера/Гнетущая.mp3": {
+      "volume": 0.97,
+      "loop": true
+    },
+    "TTRPG Sounds/music/Окружение/Дождь.mp3": {
+      "loop": true,
+      "volume": 0.51
+    },
+    "TTRPG Sounds/music/Окружение/Пещера.mp3": {
+      "loop": false
+    },
+    "TTRPG Sounds/music/Окружение/Канализация.mp3": {
+      "loop": true
+    },
+    "TTRPG Sounds/music/Окружение/Руины.mp3": {
+      "volume": 0.63
+    },
+    "TTRPG Sounds/music/Атмосфера/небольшой эпик(фон).mp3": {},
+    "TTRPG Sounds/music/Атмосфера/Спешка_эпик_.mp3": {},
+    "TTRPG Sounds/music/Атмосфера/Побег.mp3": {},
+    "TTRPG Sounds/music/Бой/Бой(ведьмак).mp3": {
+      "loop": true
+    },
+    "TTRPG Sounds/music/Бой/Бой(побег).mp3": {},
+    "TTRPG Sounds/music/Окружение/Пещера(темное).mp3": {},
+    "TTRPG Sounds/music/Таверны/Таверна(драка).mp3": {},
+    "TTRPG Sounds/music/Атмосфера/Победа(достяжение).mp3": {},
+    "TTRPG Sounds/music/Атмосфера/Активная.mp3": {
+      "loop": true
+    },
+    "TTRPG Sounds/music/Атмосфера/Мистическая.mp3": {},
+    "TTRPG Sounds/music/Атмосфера/Мистическая2.mp3": {
+      "loop": true
+    }
+  },
+  "playlistPrefs": {
+    "TTRPG Sounds/music/Поселения/Город": {}
+  },
+  "durations": {}
+}
